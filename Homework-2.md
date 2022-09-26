@@ -1,3 +1,16 @@
 Implementation of the **Num** and **Sym** classes and the associated test cases.<br/>
 
-https://github.com/SASWAT123/SoftwareEngineering/blob/7c807c954d253e7501d3b39962f3582a4d4f822f/src/main/java/test/Eg.java#L16-L29
+`    @Test
+    public void symTest()
+    {
+        Sym sym = new Sym();
+        String[] data = new String[]{"a", "a","a","a","b","b","c"};
+        for(String x : data)
+        {
+            sym.add(x);
+        }
+        String mode = sym.mid();
+        double entropy = sym.div();
+        assertEquals("a", mode);
+        assertTrue(1.37<= entropy && entropy<=1.38);        
+    }`
