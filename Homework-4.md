@@ -1,9 +1,7 @@
 Added all the bling from HW1. Also, added post-commit hooks to auto-run all the test cases, the code coverage checks, and the documentation generators <br/>
 
+This workflow will build a Java project with Maven, and cache/restore any dependencies to improve the workflow execution time
 ```yaml
-# This workflow will build a Java project with Maven, and cache/restore any dependencies to improve the workflow execution time
-# For more information see: https://help.github.com/actions/language-and-framework-guides/building-and-testing-java-with-maven
-
 
 name: Build Status
 
@@ -34,6 +32,8 @@ jobs:
       run: mvn -B package --file pom.xml
 ```
 
+This workflow performs code Code Linting Analysis and generates a report.
+
 ```yaml
 name: Code Linting Analysis Report
 on:
@@ -56,6 +56,8 @@ jobs:
           DEFAULT_BRANCH: master
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
+
+This workflow runs SonarQube Analysis.
 
 ```yaml
 name: SonarQube Analysis
