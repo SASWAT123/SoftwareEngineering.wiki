@@ -1,4 +1,6 @@
-Implementation of Test cases for csv, data and stats <br/>
+Implementation of the **Cols**, **Row** and **Data** classes and the associated test cases **csv**, **data**, **stats**.<br/>
+
+Asserts true if we can read csv files.
 
 ```java
     @Test
@@ -11,6 +13,8 @@ Implementation of Test cases for csv, data and stats <br/>
     }
 ```
 
+Asserts true if we can load a csv file into Data class.
+
 ```java
     @Test
     public void data() throws IOException, CsvException {
@@ -21,6 +25,8 @@ Implementation of Test cases for csv, data and stats <br/>
         Assert.assertTrue(true);
     }
 ```
+
+Asserts true if we run stats on csv columns and get expected results.
 
 ```java
     @Test
